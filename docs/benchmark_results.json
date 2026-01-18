@@ -1,0 +1,6 @@
+{
+  "nodes": 400,
+  "test_nodes": 120,
+  "roc_auc": 0.9787,
+  "f1_score": 0.8333
+}
